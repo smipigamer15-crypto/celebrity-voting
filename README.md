@@ -4,7 +4,7 @@
 
 ## 📸 Screenshots
 
-### 🏠 Home Page – Voting Arena
+### 🏠 Celebrity Vote 
 ![Celebrity Vote](screenshots/celebrity_vote.png)
 
 ### 🏠 Home Page – Voting Arena
