@@ -1,0 +1,15 @@
+/vendor
+/node_modules
+/storage
+.env
+.env.*
+!.env.example
+composer.lock
+package-lock.json
+.DS_Store
+.idea
+.vscode
+*.log
+*.sqlite
+*.zip
+*.tar.gz
